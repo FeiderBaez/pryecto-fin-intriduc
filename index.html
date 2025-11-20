@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda mMagica Feider</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CONTENEDOR DEL LOGIN -->
+    <section id="login-section" class="center">
+        <h2>Iniciar Sesión</h2>
+        <input type="text" id="user" placeholder="Usuario">
+        <input type="password" id="pass" placeholder="Contraseña">
+        <button id="btn-login">Entrar</button>
+        <p id="login-msg" class="msg"></p>
+    </section>
+
+    <!-- CONTENEDOR PRINCIPAL (SE OCULTA HASTA LOGUEAR) -->
+    <section id="main-app" class="hidden">
+
+        <h1>Tienda Magica Feider</h1>
+
+        <div class="contenedor">
+            <!-- Catálogo -->
+            <div id="catalogo-productos" class="catalogo"></div>
+
+            <!-- Carrito -->
+            <div id="carrito" class="carrito">
+                <h2>Carrito de Compras</h2>
+                <div id="items-carrito"></div>
+                <h3>Total: $<span id="total">0</span></h3>
+            </div>
+        </div>
+    </section>
+
+    <script src="login.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>
